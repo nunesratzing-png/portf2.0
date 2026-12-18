@@ -51,7 +51,7 @@
       } else {
         preloader.classList.add('is-done');
         document.documentElement.style.overflow = '';
-        setTimeout(() => preloader.remove(), 950);
+        setTimeout(() => preloader.remove(), 650);
       }
     };
     requestAnimationFrame(tick);
@@ -74,7 +74,7 @@
 
       event.preventDefault();
       curtain.classList.add('is-entering');
-      setTimeout(() => { window.location.href = href; }, 520);
+      setTimeout(() => { window.location.href = href; }, 430);
     });
 
     window.addEventListener('pageshow', (event) => {
@@ -94,18 +94,25 @@
     let targetY = window.innerHeight / 2;
     let x = targetX;
     let y = targetY;
-
-    window.addEventListener('mousemove', (event) => {
-      targetX = event.clientX;
-      targetY = event.clientY;
-    });
+    let rafId = null;
 
     const render = () => {
       x += (targetX - x) * 0.18;
       y += (targetY - y) * 0.18;
       cursor.style.transform = `translate(${x}px, ${y}px) translate(-50%, -50%)`;
-      requestAnimationFrame(render);
+      if (Math.abs(targetX - x) < 0.5 && Math.abs(targetY - y) < 0.5) {
+        rafId = null;
+        return;
+      }
+      rafId = requestAnimationFrame(render);
     };
+
+    window.addEventListener('mousemove', (event) => {
+      targetX = event.clientX;
+      targetY = event.clientY;
+      if (rafId === null) rafId = requestAnimationFrame(render);
+    }, { passive: true });
+
     render();
 
     const hoverSelector = 'a, button, [role="tab"], input, textarea, [data-cursor]';
@@ -158,7 +165,7 @@
         entry.target.classList.add('is-visible');
         observer.unobserve(entry.target);
       });
-    }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
+    }, { threshold: 0.05, rootMargin: '0px 0px -20px 0px' });
 
     items.forEach((item) => observer.observe(item));
   };

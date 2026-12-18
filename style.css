@@ -147,8 +147,8 @@ h1 em, h2 em, h3 em, .preloader__brand em, .curtain__brand em,
 /* Scroll reveal */
 [data-reveal] {
   opacity: 0;
-  transform: translateY(28px);
-  transition: opacity 0.9s var(--ease-out), transform 0.9s var(--ease-out);
+  transform: translateY(18px);
+  transition: opacity 0.55s var(--ease-out), transform 0.55s var(--ease-out);
   transition-delay: var(--reveal-delay, 0ms);
 }
 [data-reveal].is-visible { opacity: 1; transform: none; }
@@ -165,7 +165,7 @@ h1 em, h2 em, h3 em, .preloader__brand em, .curtain__brand em,
   align-items: center;
   justify-content: center;
   gap: 18px;
-  transition: transform 0.9s var(--ease-curtain);
+  transition: transform 0.6s var(--ease-curtain);
 }
 .preloader.is-done { transform: translateY(-100%); }
 
@@ -201,11 +201,11 @@ h1 em, h2 em, h3 em, .preloader__brand em, .curtain__brand em,
 .curtain.is-entering {
   transform: translateY(0);
   pointer-events: auto;
-  transition: transform 0.5s var(--ease-curtain);
+  transition: transform 0.4s var(--ease-curtain);
 }
 .curtain.is-leaving {
   transform: translateY(-100%);
-  transition: transform 0.6s var(--ease-curtain);
+  transition: transform 0.45s var(--ease-curtain);
 }
 
 .curtain__brand {
@@ -466,6 +466,7 @@ h1 em, h2 em, h3 em, .preloader__brand em, .curtain__brand em,
 .marquee__track {
   display: flex;
   width: max-content;
+  will-change: transform;
   animation: marquee-scroll 26s linear infinite;
 }
 .marquee:hover .marquee__track { animation-play-state: paused; }
@@ -519,7 +520,6 @@ h1 em, h2 em, h3 em, .preloader__brand em, .curtain__brand em,
   background: #111114;
   color: var(--paper);
   border: 1px solid var(--border-dark);
-  justify-content: flex-start;
 }
 .bento__card--white {
   background: var(--card-white);
@@ -702,6 +702,7 @@ h1 em, h2 em, h3 em, .preloader__brand em, .curtain__brand em,
   align-items: start;
 }
 
+.method__left { align-self: start; min-width: 0; }
 .method__sticky { position: sticky; top: 120px; }
 
 .method__photo {
@@ -836,6 +837,8 @@ h1 em, h2 em, h3 em, .preloader__brand em, .curtain__brand em,
   border-radius: 32px;
   margin: 40px 24px;
   padding: 88px 48px;
+  content-visibility: auto;
+  contain-intrinsic-size: auto 1200px;
 }
 
 .cases-block__inner { width: min(1160px, 100%); margin-inline: auto; }
@@ -1209,6 +1212,8 @@ h1 em, h2 em, h3 em, .preloader__brand em, .curtain__brand em,
   align-items: start;
 }
 .about-grid__photo {
+  align-self: start;
+  min-width: 0;
   position: sticky;
   top: 120px;
   border-radius: 20px;
@@ -1275,6 +1280,11 @@ h1 em, h2 em, h3 em, .preloader__brand em, .curtain__brand em,
 }
 
 /* ---------- 16. Responsivo ---------- */
+@media (max-width: 480px) {
+  .case-card__facts div { grid-template-columns: 1fr; gap: 6px; }
+  .split__stage-foot .label { display: none; }
+}
+
 @media (max-width: 1024px) {
   .split { grid-template-columns: 1fr; }
   .split__stage { min-height: 420px; }
