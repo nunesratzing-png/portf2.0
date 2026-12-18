@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cases — Seu Nome — Consultoria Estratégica</title>
+  <meta name="description" content="Cases reais de crescimento de receita, redução de custos e transformação operacional conduzidos pela consultoria estratégica executiva." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="cases">
+
+  <div class="preloader" aria-hidden="true"></div>
+
+  <div class="curtain" id="curtain" aria-hidden="true">
+    <p class="curtain__brand">SEU <em>NOME</em></p>
+    <span class="curtain__loader"></span>
+  </div>
+
+  <div class="cursor" id="cursor" aria-hidden="true"></div>
+
+  <header class="navbar" id="navbar">
+    <a class="navbar__brand" href="index.html" aria-label="Seu Nome — Consultoria Estratégica">SEU&nbsp;<em>NOME</em></a>
+    <nav class="navbar__links" aria-label="Navegação principal">
+      <a href="index.html">Início</a>
+      <a href="sobre.html">Sobre</a>
+      <a href="servicos.html">Serviços</a>
+      <a href="cases.html" aria-current="page">Cases</a>
+    </nav>
+    <div class="navbar__actions">
+      <button class="btn btn--solid btn--sm js-open-drawer" type="button">Agendar conversa</button>
+      <button class="navbar__burger" id="navBurger" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="navDrawer">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="nav-drawer" id="navDrawer" aria-hidden="true">
+    <nav aria-label="Navegação mobile">
+      <a href="index.html">Início</a>
+      <a href="sobre.html">Sobre</a>
+      <a href="servicos.html">Serviços</a>
+      <a href="cases.html" aria-current="page">Cases</a>
+      <button class="btn btn--solid js-open-drawer" type="button">Agendar conversa</button>
+    </nav>
+  </div>
+
+  <main id="main">
+
+    <section class="page-hero">
+      <div class="container">
+        <p class="label" data-reveal>CASES</p>
+        <h1 class="page-hero__title" data-reveal data-reveal-delay="80">Resultados com <em>nome</em>, número e prazo.</h1>
+        <p class="page-hero__lead" data-reveal data-reveal-delay="160">
+          Uma seleção de projetos em que o plano saiu da prancheta e foi parar no
+          demonstrativo financeiro.
+        </p>
+      </div>
+    </section>
+
+    <section class="cases-block" style="margin-top: 0;" aria-label="Cases selecionados">
+      <div class="cases-block__inner">
+        <div class="cases cases-page">
+
+          <article class="case-card" data-reveal data-spotlight>
+            <span class="case-card__badge">+32%</span>
+            <h3 class="case-card__title">Crescimento de receita em 12 meses</h3>
+            <svg class="case-card__chart" viewBox="0 0 300 100" fill="none" aria-hidden="true">
+              <path d="M6 88 C 50 84, 70 74, 100 66 S 160 48, 195 36 S 260 16, 294 10" stroke="#10B981" stroke-width="2.5" stroke-linecap="round"/>
+              <circle cx="294" cy="10" r="4" fill="#10B981"/>
+            </svg>
+            <dl class="case-card__facts">
+              <div><dt>Contexto</dt><dd>Indústria de bens de capital com receita estagnada há três anos e pipeline dependente de dois vendedores.</dd></div>
+              <div><dt>Intervenção</dt><dd>Reposicionamento comercial, nova régua de precificação e rotina semanal de gestão de pipeline.</dd></div>
+              <div><dt>Impacto</dt><dd>Receita 32% maior em 12 meses, com margem preservada e time comercial triplicando as oportunidades qualificadas.</dd></div>
+            </dl>
+          </article>
+
+          <article class="case-card" data-reveal data-reveal-delay="80" data-spotlight>
+            <span class="case-card__badge">-18%</span>
+            <h3 class="case-card__title">Redução de custos operacionais</h3>
+            <svg class="case-card__chart" viewBox="0 0 300 100" fill="none" aria-hidden="true">
+              <rect x="20"  y="14" width="34" height="72" rx="4" fill="rgba(255,255,255,0.18)"/>
+              <rect x="88"  y="28" width="34" height="58" rx="4" fill="rgba(255,255,255,0.28)"/>
+              <rect x="156" y="44" width="34" height="42" rx="4" fill="rgba(255,255,255,0.4)"/>
+              <rect x="224" y="58" width="34" height="28" rx="4" fill="#10B981"/>
+            </svg>
+            <dl class="case-card__facts">
+              <div><dt>Contexto</dt><dd>Operação de serviços com custo crescente acima da inflação e margem em queda por quatro trimestres.</dd></div>
+              <div><dt>Intervenção</dt><dd>Redesenho de processos, consolidação de fornecedores e automação das rotinas de backoffice.</dd></div>
+              <div><dt>Impacto</dt><dd>Custos 18% menores em dois trimestres, sem corte de capacidade e com SLA de atendimento em alta.</dd></div>
+            </dl>
+          </article>
+
+          <article class="case-card" data-reveal data-spotlight>
+            <span class="case-card__badge">+2,4x</span>
+            <h3 class="case-card__title">Giro de estoque em varejo especializado</h3>
+            <svg class="case-card__chart" viewBox="0 0 300 100" fill="none" aria-hidden="true">
+              <path d="M6 84 C 60 82, 90 74, 130 62 S 220 34, 294 18" stroke="#10B981" stroke-width="2.5" stroke-linecap="round"/>
+              <circle cx="294" cy="18" r="4" fill="#10B981"/>
+            </svg>
+            <dl class="case-card__facts">
+              <div><dt>Contexto</dt><dd>Rede de varejo com capital parado em estoque lentificado e ruptura nas linhas de maior saída.</dd></div>
+              <div><dt>Intervenção</dt><dd>Curva ABC por loja, política de reposição por giro e liquidação estruturada de itens parados.</dd></div>
+              <div><dt>Impacto</dt><dd>Giro 2,4 vezes maior em uma temporada, liberando capital para a expansão de três novas lojas.</dd></div>
+            </dl>
+          </article>
+
+          <article class="case-card" data-reveal data-reveal-delay="80" data-spotlight>
+            <span class="case-card__badge">-40%</span>
+            <h3 class="case-card__title">Tempo de ciclo em indústria de processo</h3>
+            <svg class="case-card__chart" viewBox="0 0 300 100" fill="none" aria-hidden="true">
+              <rect x="20"  y="12" width="34" height="74" rx="4" fill="rgba(255,255,255,0.18)"/>
+              <rect x="88"  y="30" width="34" height="56" rx="4" fill="rgba(255,255,255,0.28)"/>
+              <rect x="156" y="48" width="34" height="38" rx="4" fill="rgba(255,255,255,0.4)"/>
+              <rect x="224" y="62" width="34" height="24" rx="4" fill="#10B981"/>
+            </svg>
+            <dl class="case-card__facts">
+              <div><dt>Contexto</dt><dd>Planta com pedidos atrasados e lead time de ponta a ponta acima do dobro do prometido ao mercado.</dd></div>
+              <div><dt>Intervenção</dt><dd>Mapeamento do fluxo de valor, sequenciamento de produção e comitê semanal de destravamento.</dd></div>
+              <div><dt>Impacto</dt><dd>Ciclo 40% mais curto em quatro meses, com pontualidade de entrega saindo de 61% para 94%.</dd></div>
+            </dl>
+          </article>
+        </div>
+
+        <figure class="testimonial" data-reveal>
+          <span class="testimonial__quote-mark" aria-hidden="true">“</span>
+          <blockquote>
+            Em seis meses saímos de um plano genérico para uma estratégia que o time
+            inteiro entende e executa. Os resultados apareceram já no trimestre seguinte.
+          </blockquote>
+          <figcaption>Maria Fernanda S. — CEO, indústria de bens de capital</figcaption>
+        </figure>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__top">
+      <h2 class="footer__cta" data-reveal>O próximo case pode ser o <em>seu</em>.</h2>
+      <div class="footer__actions" data-reveal>
+        <button class="btn btn--emerald js-open-drawer" type="button">Abrir agenda →</button>
+        <a class="btn btn--glass" href="https://wa.me/5511999999999?text=Ol%C3%A1%2C%20gostaria%20de%20conversar%20sobre%20consultoria%20estrat%C3%A9gica." target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </div>
+
+    <div class="container footer__nav" data-reveal>
+      <nav aria-label="Navegação do rodapé">
+        <a href="index.html">Início</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="servicos.html">Serviços</a>
+        <a href="cases.html">Cases</a>
+      </nav>
+      <p class="footer__note">Consultoria estratégica executiva · Atuação nacional e internacional</p>
+    </div>
+
+    <p class="footer__brand" aria-hidden="true">SEU&nbsp;NOME</p>
+  </footer>
+
+  <div class="drawer-overlay" id="drawerOverlay" hidden></div>
+  <aside class="drawer" id="quickDrawer" aria-hidden="true" aria-label="Agendar conversa">
+    <div class="drawer__head">
+      <p class="label">AGENDAR CONVERSA</p>
+      <button class="drawer__close" id="drawerClose" type="button" aria-label="Fechar">
+        <svg viewBox="0 0 20 20" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15"/></svg>
+      </button>
+    </div>
+    <p class="drawer__lead">Conte em duas linhas o seu momento. Resposta em até um dia útil.</p>
+    <form class="drawer__form" id="drawerForm" novalidate>
+      <label>
+        <span class="drawer__field-label">Nome</span>
+        <input type="text" name="nome" required autocomplete="name" placeholder="Seu nome completo" />
+      </label>
+      <label>
+        <span class="drawer__field-label">E-mail corporativo</span>
+        <input type="email" name="email" required autocomplete="email" placeholder="voce@empresa.com" />
+      </label>
+      <label>
+        <span class="drawer__field-label">Desafio principal</span>
+        <textarea name="desafio" rows="4" required placeholder="Ex.: crescer receita sem comprometer margem"></textarea>
+      </label>
+      <button class="btn btn--emerald btn--full" type="submit">Enviar via WhatsApp →</button>
+    </form>
+  </aside>
+
+  <script src="https://unpkg.com/lenis@1.1.14/dist/lenis.min.js" defer></script>
+  <script src="script.js" defer></script>
+</body>
+</html>
